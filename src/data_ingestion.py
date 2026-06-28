@@ -23,7 +23,7 @@ def main():
             "name": f.name,
             "shape": df.shape,
             "cols": list(df.columns),
-            "dtypes": {c: str(d.dtype) for c, d in df.dtypes.items()},
+            "dtypes": {c: str(d) for c, d in df.dtypes.items()},
             "head": df.head(5).to_string(),
             "missing": missing[missing > 0].to_dict(),
             "total_missing": int(missing.sum()),
